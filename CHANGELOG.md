@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/david-grosskost/suitecrm-ext-opportunity-reminders/compare/v0.1.2...v0.1.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update suitecrm-devkit to 0.39 ([#17](https://github.com/david-grosskost/suitecrm-ext-opportunity-reminders/issues/17)) ([fb0b7ac](https://github.com/david-grosskost/suitecrm-ext-opportunity-reminders/commit/fb0b7acad2442d1ada1525dce2db40a9d1669d10))
+
 ## [0.1.2](https://github.com/david-grosskost/suitecrm-ext-opportunity-reminders/compare/v0.1.1...v0.1.2) (2026-11-14)
 
 
